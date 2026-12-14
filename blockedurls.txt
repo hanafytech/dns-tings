@@ -1,0 +1,10 @@
+# Firmware updates (United States)
+dus01.ps3.update.playstation.net
+dus01.ps4.update.playstation.net
+dus01.ps5.update.playstation.net
+fus01.ps3.update.playstation.net
+fus01.ps4.update.playstation.net
+fus01.ps5.update.playstation.net
+hus01.ps3.update.playstation.net
+hus01.ps4.update.playstation.net
+hus01.ps5.update.playstation.net
